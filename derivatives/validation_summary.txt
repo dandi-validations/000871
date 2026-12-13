@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 769
+By severity:
+  ERROR: 284
+  WARNING: 201
+  INFO: 284
+By validator:
+  dandi: 284
+  pynwb: 284
+  nwbinspector: 201
+By standard:
+  DANDI-LAYOUT: 284
+  NWB: 284
+  N/A: 201
