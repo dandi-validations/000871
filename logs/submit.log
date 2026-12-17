@@ -1,0 +1,681 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-17T13:37:29+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-17T13:37:29+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000871 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000871 --output ./derivatives bash './code/run.sh' '.' '000871' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000871/draft/dandiset.yaml?versionId=tcYQjZbea2nGfhCr81G8WlqHCAVWrrkW'"...
+2026-12-17T13:37:29+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000871 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101628_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712756-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809223-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345893-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809217-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345892-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712744-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712754-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712746-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809219-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345899-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809227-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712750-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809222-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712747-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345901-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809220-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345898-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345895-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809226-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809229-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345896-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712751-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345890-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101623-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101619-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712753-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101628-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864979-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864971-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101617-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610265-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610268-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101626-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610269-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864976-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101622-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864977-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101620-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610263-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610272-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101625-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864970-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610271-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610274-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864968-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610266-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864974-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864973-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660427-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660420-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809217_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809220_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809223_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809219_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809227_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712753_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712746_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712751_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345895_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712754_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712747_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712744_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345892_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809226_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809222_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345896_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345893_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809229_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345890_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345901_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712756_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712750_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345899_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345898_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864968_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864971_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610263_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864970_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101626_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610265_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864973_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610271_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864976_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610274_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101622_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610266_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610272_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864979_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101619_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864974_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864977_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610268_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610269_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101623_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101620_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101625_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101617_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680866-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680862-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680869-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680861-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928616-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660415-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928625-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680865-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660421-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928619-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660413-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680868-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928626-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928623-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680871-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680859-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660417-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928622-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928628-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660425-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928618-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937736-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487567-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487569-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660429-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487564-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937734-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385130-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385133-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937731-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487558-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487560-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487566-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937730-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385131-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487563-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487556-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937728-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937727-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385139-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385134-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385136-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385128-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385137-raw-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680859_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680861_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680865_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680862_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680866_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928616_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680871_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680868_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928625_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928618_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928619_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680869_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928623_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928622_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660413_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660420_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660417_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928626_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660429_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660421_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660425_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660415_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928628_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660427_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937727_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937730_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937725_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937728_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937734_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487556_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937731_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937733_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487560_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487558_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487563_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937736_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487564_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487567_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487566_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487569_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385131_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385130_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385139_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385137_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385133_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385134_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385136_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385128_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345892-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345895-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345899-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345893-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809223-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809229-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712744-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345901-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712753-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660415-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680862-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680868-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928628-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809227-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660429-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712751-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660427-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928625-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345898-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660420-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660413-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928623-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712747-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928626-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712750-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660417-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809219-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660421-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680866-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680861-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1244303662-acq-1244660425-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928622-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809220-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937728-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809217-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864973-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937727-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101625-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487567-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487563-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610263-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937736-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610266-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101623-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928619-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487566-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610265-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487556-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487564-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487560-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487558-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680859-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937734-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937730-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610271-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101628-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864970-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610269-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385134-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385137-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610268-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610272-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238455470-acq-1238610274-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385133-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1246372987-acq-1246487569-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385139-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385130-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385136-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385131-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1247233186-acq-1247385128-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928618-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101617-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345890-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864976-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680865-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101619-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1245548523-acq-1245937731-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101626-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712756-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243805593-acq-1243928616-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680871-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101622-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238929581-acq-1239101620-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864979-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864968-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809226-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864974-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-656228/sub-656228_ses-1243569562-acq-1243680869-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237081845-acq-1237345896-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237338784-acq-1237809222-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712746-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1237558566-acq-1237712754-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864977-denoised-movies_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000871/sub-644972/sub-644972_ses-1238698227-acq-1238864971-denoised-movies_image+ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 284)
+Registered 284 of 284 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000871 (--missing-file-content=stream, -J 8) ===
+2026-12-17 13:37:38,291 [    INFO] Validating 284 files
+2026-12-17 13:38:06,229 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:06,271 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:07,204 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:07,253 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:14,436 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:14,619 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:18,258 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:18,317 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:38:21,876 [    INFO] [1/284] sub-644972/sub-644972_ses-1237558566-acq-1237712753_image+ophys.nwb: 2 issues
+2026-12-17 13:38:22,299 [    INFO] [2/284] sub-644972/sub-644972_ses-1237558566-acq-1237712754_image+ophys.nwb: 2 issues
+2026-12-17 13:38:22,641 [    INFO] [3/284] sub-644972/sub-644972_ses-1237338784-acq-1237809223-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:38:23,586 [    INFO] [4/284] sub-644972/sub-644972_ses-1237338784-acq-1237809222-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:38:36,889 [    INFO] [5/284] sub-644972/sub-644972_ses-1238455470-acq-1238610271-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:38:37,085 [    INFO] [6/284] sub-644972/sub-644972_ses-1238455470-acq-1238610266_image+ophys.nwb: 2 issues
+2026-12-17 13:38:43,219 [    INFO] [7/284] sub-644972/sub-644972_ses-1238929581-acq-1239101619-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:38:44,055 [    INFO] [8/284] sub-644972/sub-644972_ses-1238929581-acq-1239101625-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:38:55,852 [    INFO] [9/284] sub-644972/sub-644972_ses-1237338784-acq-1237809227-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:39:07,477 [    INFO] [10/284] sub-644972/sub-644972_ses-1237558566-acq-1237712746_image+ophys.nwb: 2 issues
+2026-12-17 13:39:10,224 [    INFO] [11/284] sub-644972/sub-644972_ses-1237081845-acq-1237345892_image+ophys.nwb: 1 issue
+2026-12-17 13:39:15,020 [    INFO] [12/284] sub-644972/sub-644972_ses-1237081845-acq-1237345890-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:39:16,291 [    INFO] [13/284] sub-644972/sub-644972_ses-1237081845-acq-1237345895-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:39:31,367 [    INFO] [14/284] sub-644972/sub-644972_ses-1238455470-acq-1238610272-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:39:32,123 [    INFO] [15/284] sub-644972/sub-644972_ses-1238929581-acq-1239101625_image+ophys.nwb: 2 issues
+2026-12-17 13:39:32,560 [    INFO] [16/284] sub-644972/sub-644972_ses-1238929581-acq-1239101625-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:39:38,895 [    INFO] [17/284] sub-644972/sub-644972_ses-1237558566-acq-1237712746-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:39:42,575 [    INFO] [18/284] sub-644972/sub-644972_ses-1238455470-acq-1238610263-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:39:59,743 [    INFO] [19/284] sub-644972/sub-644972_ses-1238698227-acq-1238864974_image+ophys.nwb: 2 issues
+2026-12-17 13:40:03,195 [    INFO] [20/284] sub-644972/sub-644972_ses-1237558566-acq-1237712750-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:40:06,289 [    INFO] [21/284] sub-644972/sub-644972_ses-1237338784-acq-1237809229-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:40:10,337 [    INFO] [22/284] sub-644972/sub-644972_ses-1237558566-acq-1237712754-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:40:14,344 [    INFO] [23/284] sub-644972/sub-644972_ses-1238929581-acq-1239101619-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:40:14,819 [    INFO] [24/284] sub-644972/sub-644972_ses-1237338784-acq-1237809217_image+ophys.nwb: 1 issue
+2026-12-17 13:40:18,473 [    INFO] [25/284] sub-644972/sub-644972_ses-1238455470-acq-1238610271_image+ophys.nwb: 2 issues
+2026-12-17 13:40:25,860 [    INFO] [26/284] sub-644972/sub-644972_ses-1238929581-acq-1239101626-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:40:46,071 [    INFO] [27/284] sub-644972/sub-644972_ses-1237338784-acq-1237809226_image+ophys.nwb: 1 issue
+2026-12-17 13:40:47,608 [    INFO] [28/284] sub-644972/sub-644972_ses-1238698227-acq-1238864968_image+ophys.nwb: 2 issues
+2026-12-17 13:40:49,905 [    INFO] [29/284] sub-644972/sub-644972_ses-1238455470-acq-1238610271-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:40:56,762 [    INFO] [30/284] sub-644972/sub-644972_ses-1237558566-acq-1237712756-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:06,557 [    INFO] [31/284] sub-644972/sub-644972_ses-1238698227-acq-1238864976-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:07,006 [    INFO] [32/284] sub-644972/sub-644972_ses-1238929581-acq-1239101620-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:09,832 [    INFO] [33/284] sub-644972/sub-644972_ses-1238698227-acq-1238864968-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:16,450 [    INFO] [34/284] sub-644972/sub-644972_ses-1238698227-acq-1238864968-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:17,125 [    INFO] [35/284] sub-644972/sub-644972_ses-1237558566-acq-1237712744-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:23,481 [    INFO] [36/284] sub-644972/sub-644972_ses-1237338784-acq-1237809229-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:41:30,412 [    INFO] [37/284] sub-644972/sub-644972_ses-1238455470-acq-1238610263-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:36,566 [    INFO] [38/284] sub-644972/sub-644972_ses-1237338784-acq-1237809223-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:38,222 [    INFO] [39/284] sub-644972/sub-644972_ses-1237558566-acq-1237712753-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:41:40,590 [    INFO] [40/284] sub-644972/sub-644972_ses-1237081845-acq-1237345895-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:41:50,293 [    INFO] [41/284] sub-644972/sub-644972_ses-1237338784-acq-1237809220-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:41:57,368 [    INFO] [42/284] sub-644972/sub-644972_ses-1238455470-acq-1238610266-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:01,097 [    INFO] [43/284] sub-644972/sub-644972_ses-1237558566-acq-1237712756-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:08,386 [    INFO] [44/284] sub-644972/sub-644972_ses-1238698227-acq-1238864971_image+ophys.nwb: 2 issues
+2026-12-17 13:42:19,620 [    INFO] [45/284] sub-644972/sub-644972_ses-1237081845-acq-1237345890_image+ophys.nwb: 1 issue
+2026-12-17 13:42:22,548 [    INFO] [46/284] sub-644972/sub-644972_ses-1238929581-acq-1239101617-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:30,973 [    INFO] [47/284] sub-644972/sub-644972_ses-1238698227-acq-1238864971-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:31,232 [    INFO] [48/284] sub-644972/sub-644972_ses-1238698227-acq-1238864970-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:32,851 [    INFO] [49/284] sub-644972/sub-644972_ses-1238698227-acq-1238864979-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:35,130 [    INFO] [50/284] sub-644972/sub-644972_ses-1237081845-acq-1237345892-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:42:42,433 [    INFO] [51/284] sub-644972/sub-644972_ses-1237558566-acq-1237712753-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:42,768 [    INFO] [52/284] sub-644972/sub-644972_ses-1238455470-acq-1238610266-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:42:58,580 [    INFO] [53/284] sub-644972/sub-644972_ses-1237338784-acq-1237809226-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:43:01,466 [    INFO] [54/284] sub-644972/sub-644972_ses-1237081845-acq-1237345896_image+ophys.nwb: 2 issues
+2026-12-17 13:43:02,962 [    INFO] [55/284] sub-644972/sub-644972_ses-1237558566-acq-1237712751-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:43:05,039 [    INFO] [56/284] sub-644972/sub-644972_ses-1237558566-acq-1237712746-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:43:18,317 [    INFO] [57/284] sub-644972/sub-644972_ses-1238929581-acq-1239101617_image+ophys.nwb: 2 issues
+2026-12-17 13:43:21,872 [    INFO] [58/284] sub-644972/sub-644972_ses-1238698227-acq-1238864977-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:43:27,513 [    INFO] [59/284] sub-644972/sub-644972_ses-1237558566-acq-1237712751_image+ophys.nwb: 2 issues
+2026-12-17 13:43:32,442 [    INFO] [60/284] sub-644972/sub-644972_ses-1238698227-acq-1238864979_image+ophys.nwb: 2 issues
+2026-12-17 13:43:33,108 [    INFO] [61/284] sub-644972/sub-644972_ses-1238929581-acq-1239101623_image+ophys.nwb: 2 issues
+2026-12-17 13:43:47,041 [    INFO] [62/284] sub-644972/sub-644972_ses-1237558566-acq-1237712754-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:43:48,536 [    INFO] [63/284] sub-644972/sub-644972_ses-1238455470-acq-1238610268-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:43:48,564 [    INFO] [64/284] sub-644972/sub-644972_ses-1237081845-acq-1237345890-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:43:55,046 [    INFO] [65/284] sub-644972/sub-644972_ses-1237081845-acq-1237345899_image+ophys.nwb: 1 issue
+2026-12-17 13:44:03,906 [    INFO] [66/284] sub-644972/sub-644972_ses-1238455470-acq-1238610274_image+ophys.nwb: 2 issues
+2026-12-17 13:44:12,558 [    INFO] [67/284] sub-644972/sub-644972_ses-1238455470-acq-1238610274-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:44:17,548 [    INFO] [68/284] sub-644972/sub-644972_ses-1237081845-acq-1237345898_image+ophys.nwb: 1 issue
+2026-12-17 13:44:18,594 [    INFO] [69/284] sub-644972/sub-644972_ses-1238455470-acq-1238610265-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:44:21,908 [    INFO] [70/284] sub-644972/sub-644972_ses-1237081845-acq-1237345898-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:44:22,336 [    INFO] [71/284] sub-644972/sub-644972_ses-1238698227-acq-1238864970-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:44:22,765 [    INFO] [72/284] sub-644972/sub-644972_ses-1237338784-acq-1237809227-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:44:23,739 [    INFO] [73/284] sub-644972/sub-644972_ses-1237558566-acq-1237712747_image+ophys.nwb: 2 issues
+2026-12-17 13:44:42,244 [    INFO] [74/284] sub-644972/sub-644972_ses-1237558566-acq-1237712756_image+ophys.nwb: 2 issues
+2026-12-17 13:44:49,973 [    INFO] [75/284] sub-644972/sub-644972_ses-1238455470-acq-1238610272_image+ophys.nwb: 2 issues
+2026-12-17 13:44:53,156 [    INFO] [76/284] sub-644972/sub-644972_ses-1237558566-acq-1237712744_image+ophys.nwb: 2 issues
+2026-12-17 13:45:08,950 [    INFO] [77/284] sub-644972/sub-644972_ses-1238698227-acq-1238864971-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:45:09,242 [    INFO] [78/284] sub-644972/sub-644972_ses-1238929581-acq-1239101623-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:45:12,169 [    INFO] [79/284] sub-644972/sub-644972_ses-1238698227-acq-1238864970_image+ophys.nwb: 2 issues
+2026-12-17 13:45:15,019 [    INFO] [80/284] sub-644972/sub-644972_ses-1238929581-acq-1239101622-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:45:15,464 [    INFO] [81/284] sub-644972/sub-644972_ses-1238929581-acq-1239101623-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:45:31,919 [    INFO] [82/284] sub-644972/sub-644972_ses-1238929581-acq-1239101628_image+ophys.nwb: 2 issues
+2026-12-17 13:45:41,335 [    INFO] [83/284] sub-644972/sub-644972_ses-1237081845-acq-1237345899-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:45:41,934 [    INFO] [84/284] sub-644972/sub-644972_ses-1238929581-acq-1239101622_image+ophys.nwb: 2 issues
+2026-12-17 13:45:42,522 [    INFO] [85/284] sub-644972/sub-644972_ses-1238929581-acq-1239101620-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:45:44,580 [    INFO] [86/284] sub-644972/sub-644972_ses-1237338784-acq-1237809226-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:45:59,345 [    INFO] [87/284] sub-644972/sub-644972_ses-1238929581-acq-1239101626_image+ophys.nwb: 2 issues
+2026-12-17 13:46:01,296 [    INFO] [88/284] sub-644972/sub-644972_ses-1237558566-acq-1237712751-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:46:01,443 [    INFO] [89/284] sub-644972/sub-644972_ses-1238455470-acq-1238610268_image+ophys.nwb: 2 issues
+2026-12-17 13:46:02,443 [    INFO] [90/284] sub-644972/sub-644972_ses-1238455470-acq-1238610272-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:46:12,804 [    INFO] [91/284] sub-644972/sub-644972_ses-1237558566-acq-1237712750-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:46:30,223 [    INFO] [92/284] sub-644972/sub-644972_ses-1238698227-acq-1238864979-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:46:30,649 [    INFO] [93/284] sub-644972/sub-644972_ses-1237338784-acq-1237809219-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:46:33,933 [    INFO] [94/284] sub-644972/sub-644972_ses-1238929581-acq-1239101628-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:46:34,813 [    INFO] [95/284] sub-644972/sub-644972_ses-1237081845-acq-1237345901-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:46:37,972 [    INFO] [96/284] sub-644972/sub-644972_ses-1237338784-acq-1237809217-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:46:43,892 [    INFO] [97/284] sub-644972/sub-644972_ses-1238455470-acq-1238610269_image+ophys.nwb: 2 issues
+2026-12-17 13:46:46,054 [    INFO] [98/284] sub-644972/sub-644972_ses-1237081845-acq-1237345901-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:46:48,520 [    INFO] [99/284] sub-644972/sub-644972_ses-1238455470-acq-1238610268-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:47:02,618 [    INFO] [100/284] sub-644972/sub-644972_ses-1237338784-acq-1237809223_image+ophys.nwb: 2 issues
+2026-12-17 13:47:15,992 [    INFO] [101/284] sub-644972/sub-644972_ses-1237081845-acq-1237345901_image+ophys.nwb: 1 issue
+2026-12-17 13:47:16,793 [    INFO] [102/284] sub-644972/sub-644972_ses-1237081845-acq-1237345896-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:47:20,990 [    INFO] [103/284] sub-644972/sub-644972_ses-1237338784-acq-1237809219-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:47:23,367 [    INFO] [104/284] sub-644972/sub-644972_ses-1238929581-acq-1239101622-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:47:26,254 [    INFO] [105/284] sub-644972/sub-644972_ses-1238929581-acq-1239101620_image+ophys.nwb: 2 issues
+2026-12-17 13:47:30,585 [    INFO] [106/284] sub-644972/sub-644972_ses-1237558566-acq-1237712750_image+ophys.nwb: 2 issues
+2026-12-17 13:47:32,104 [    INFO] [107/284] sub-644972/sub-644972_ses-1238455470-acq-1238610263_image+ophys.nwb: 2 issues
+2026-12-17 13:47:35,464 [    INFO] [108/284] sub-644972/sub-644972_ses-1238455470-acq-1238610274-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:47:54,106 [    INFO] [109/284] sub-644972/sub-644972_ses-1237081845-acq-1237345899-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:47:54,169 [    INFO] [110/284] sub-644972/sub-644972_ses-1237558566-acq-1237712747-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:47:58,461 [    INFO] [111/284] sub-644972/sub-644972_ses-1237338784-acq-1237809222-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:48:07,382 [    INFO] [112/284] sub-644972/sub-644972_ses-1237338784-acq-1237809220_image+ophys.nwb: 1 issue
+2026-12-17 13:48:18,215 [    INFO] [113/284] sub-644972/sub-644972_ses-1238698227-acq-1238864973-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:48:18,680 [    INFO] [114/284] sub-644972/sub-644972_ses-1238698227-acq-1238864976-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:48:22,533 [    INFO] [115/284] sub-644972/sub-644972_ses-1238455470-acq-1238610269-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:48:23,736 [    INFO] [116/284] sub-644972/sub-644972_ses-1238929581-acq-1239101628-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:48:26,875 [    INFO] [117/284] sub-644972/sub-644972_ses-1237338784-acq-1237809222_image+ophys.nwb: 1 issue
+2026-12-17 13:48:27,874 [    INFO] [118/284] sub-644972/sub-644972_ses-1237081845-acq-1237345895_image+ophys.nwb: 1 issue
+2026-12-17 13:48:43,419 [    INFO] [119/284] sub-644972/sub-644972_ses-1238455470-acq-1238610265_image+ophys.nwb: 2 issues
+2026-12-17 13:48:50,151 [    INFO] [120/284] sub-644972/sub-644972_ses-1237558566-acq-1237712747-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:48:51,574 [    INFO] [121/284] sub-644972/sub-644972_ses-1237338784-acq-1237809220-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:48:55,386 [    INFO] [122/284] sub-644972/sub-644972_ses-1237338784-acq-1237809217-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:48:59,074 [    INFO] [123/284] sub-644972/sub-644972_ses-1237338784-acq-1237809229_image+ophys.nwb: 1 issue
+2026-12-17 13:49:12,152 [    INFO] [124/284] sub-644972/sub-644972_ses-1238698227-acq-1238864973-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:16,074 [    INFO] [125/284] sub-644972/sub-644972_ses-1238929581-acq-1239101626-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:17,820 [    INFO] [126/284] sub-644972/sub-644972_ses-1238698227-acq-1238864973_image+ophys.nwb: 2 issues
+2026-12-17 13:49:23,662 [    INFO] [127/284] sub-644972/sub-644972_ses-1237081845-acq-1237345892-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:49:26,944 [    INFO] [128/284] sub-644972/sub-644972_ses-1237558566-acq-1237712744-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:35,124 [    INFO] [129/284] sub-644972/sub-644972_ses-1238698227-acq-1238864974-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:37,280 [    INFO] [130/284] sub-644972/sub-644972_ses-1238698227-acq-1238864976_image+ophys.nwb: 2 issues
+2026-12-17 13:49:42,676 [    INFO] [131/284] sub-644972/sub-644972_ses-1237081845-acq-1237345896-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:50,260 [    INFO] [132/284] sub-644972/sub-644972_ses-1237081845-acq-1237345893-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:49:55,292 [    INFO] [133/284] sub-644972/sub-644972_ses-1237081845-acq-1237345893-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:50:05,214 [    INFO] [134/284] sub-644972/sub-644972_ses-1238698227-acq-1238864974-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:50:06,594 [    INFO] [135/284] sub-644972/sub-644972_ses-1237338784-acq-1237809227_image+ophys.nwb: 1 issue
+2026-12-17 13:50:06,881 [    INFO] [136/284] sub-644972/sub-644972_ses-1238698227-acq-1238864977_image+ophys.nwb: 2 issues
+2026-12-17 13:50:13,394 [    INFO] [137/284] sub-644972/sub-644972_ses-1237081845-acq-1237345898-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:50:23,113 [    INFO] [138/284] sub-644972/sub-644972_ses-1238455470-acq-1238610265-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:50:30,029 [    INFO] [139/284] sub-644972/sub-644972_ses-1238929581-acq-1239101619_image+ophys.nwb: 2 issues
+2026-12-17 13:50:37,376 [    INFO] [140/284] sub-644972/sub-644972_ses-1237338784-acq-1237809219_image+ophys.nwb: 1 issue
+2026-12-17 13:50:38,749 [    INFO] [141/284] sub-644972/sub-644972_ses-1237081845-acq-1237345893_image+ophys.nwb: 2 issues
+2026-12-17 13:50:43,531 [    INFO] [142/284] sub-644972/sub-644972_ses-1238929581-acq-1239101617-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:50:53,385 [    INFO] [143/284] sub-656228/sub-656228_ses-1243569562-acq-1243680869_image+ophys.nwb: 1 issue
+2026-12-17 13:50:53,784 [    INFO] [144/284] sub-644972/sub-644972_ses-1238455470-acq-1238610269-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:50:58,791 [    INFO] [145/284] sub-644972/sub-644972_ses-1238698227-acq-1238864977-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:51:03,268 [    INFO] [146/284] sub-656228/sub-656228_ses-1245548523-acq-1245937736-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:51:15,961 [    INFO] [147/284] sub-656228/sub-656228_ses-1244303662-acq-1244660421_image+ophys.nwb: 1 issue
+2026-12-17 13:51:17,354 [    INFO] [148/284] sub-656228/sub-656228_ses-1246372987-acq-1246487569-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:51:27,886 [    INFO] [149/284] sub-656228/sub-656228_ses-1245548523-acq-1245937734-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:51:30,366 [    INFO] [150/284] sub-656228/sub-656228_ses-1243569562-acq-1243680862_image+ophys.nwb: 1 issue
+2026-12-17 13:51:34,351 [    INFO] [151/284] sub-656228/sub-656228_ses-1247233186-acq-1247385133-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:51:44,716 [    INFO] [152/284] sub-656228/sub-656228_ses-1247233186-acq-1247385134-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:51:48,404 [    INFO] [153/284] sub-656228/sub-656228_ses-1244303662-acq-1244660417-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:51:52,216 [    INFO] [154/284] sub-656228/sub-656228_ses-1247233186-acq-1247385128_image+ophys.nwb: 1 issue
+2026-12-17 13:51:52,222 [    INFO] [155/284] sub-656228/sub-656228_ses-1244303662-acq-1244660425-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:51:53,252 [    INFO] [156/284] sub-656228/sub-656228_ses-1247233186-acq-1247385130-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:01,939 [    INFO] [157/284] sub-656228/sub-656228_ses-1243569562-acq-1243680868_image+ophys.nwb: 1 issue
+2026-12-17 13:52:11,352 [    INFO] [158/284] sub-656228/sub-656228_ses-1243569562-acq-1243680861-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:16,942 [    INFO] [159/284] sub-656228/sub-656228_ses-1243805593-acq-1243928618_image+ophys.nwb: 1 issue
+2026-12-17 13:52:18,798 [    INFO] [160/284] sub-656228/sub-656228_ses-1245548523-acq-1245937731-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:52:24,518 [    INFO] [161/284] sub-656228/sub-656228_ses-1243569562-acq-1243680862-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:27,596 [    INFO] [162/284] sub-656228/sub-656228_ses-1243569562-acq-1243680865-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:41,727 [    INFO] [163/284] sub-656228/sub-656228_ses-1247233186-acq-1247385136-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:43,629 [    INFO] [164/284] sub-656228/sub-656228_ses-1247233186-acq-1247385131-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:53,300 [    INFO] [165/284] sub-656228/sub-656228_ses-1246372987-acq-1246487560-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:52:59,357 [    INFO] [166/284] sub-656228/sub-656228_ses-1243569562-acq-1243680871_image+ophys.nwb: 1 issue
+2026-12-17 13:53:08,131 [    INFO] [167/284] sub-656228/sub-656228_ses-1247233186-acq-1247385134-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:53:08,326 [    INFO] [168/284] sub-656228/sub-656228_ses-1247233186-acq-1247385130_image+ophys.nwb: 1 issue
+2026-12-17 13:53:09,444 [    INFO] [169/284] sub-656228/sub-656228_ses-1247233186-acq-1247385128-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:53:24,637 [    INFO] [170/284] sub-656228/sub-656228_ses-1243805593-acq-1243928622-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:53:32,522 [    INFO] [171/284] sub-656228/sub-656228_ses-1247233186-acq-1247385139_image+ophys.nwb: 1 issue
+2026-12-17 13:53:33,726 [    INFO] [172/284] sub-656228/sub-656228_ses-1246372987-acq-1246487556_image+ophys.nwb: 1 issue
+2026-12-17 13:53:38,864 [    INFO] [173/284] sub-656228/sub-656228_ses-1245548523-acq-1245937727-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:53:44,763 [    INFO] [174/284] sub-656228/sub-656228_ses-1243569562-acq-1243680871-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:53:50,497 [    INFO] [175/284] sub-656228/sub-656228_ses-1245548523-acq-1245937736-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:53:58,738 [    INFO] [176/284] sub-656228/sub-656228_ses-1246372987-acq-1246487569_image+ophys.nwb: 1 issue
+2026-12-17 13:54:01,036 [    INFO] [177/284] sub-656228/sub-656228_ses-1245548523-acq-1245937734-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:54:04,722 [    INFO] [178/284] sub-656228/sub-656228_ses-1244303662-acq-1244660421-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:07,376 [    INFO] [179/284] sub-656228/sub-656228_ses-1243805593-acq-1243928619-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:11,128 [    INFO] [180/284] sub-656228/sub-656228_ses-1244303662-acq-1244660420_image+ophys.nwb: 1 issue
+2026-12-17 13:54:15,745 [    INFO] [181/284] sub-656228/sub-656228_ses-1246372987-acq-1246487558-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:19,772 [    INFO] [182/284] sub-656228/sub-656228_ses-1243569562-acq-1243680861-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:33,101 [    INFO] [183/284] sub-656228/sub-656228_ses-1243805593-acq-1243928623-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:36,303 [    INFO] [184/284] sub-656228/sub-656228_ses-1243569562-acq-1243680869-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:40,062 [    INFO] [185/284] sub-656228/sub-656228_ses-1247233186-acq-1247385131_image+ophys.nwb: 1 issue
+2026-12-17 13:54:47,831 [    INFO] [186/284] sub-656228/sub-656228_ses-1243805593-acq-1243928626-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:48,745 [    INFO] [187/284] sub-656228/sub-656228_ses-1243805593-acq-1243928628-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:50,771 [    INFO] [188/284] sub-656228/sub-656228_ses-1243805593-acq-1243928626-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:54:59,885 [    INFO] [189/284] sub-656228/sub-656228_ses-1247233186-acq-1247385139-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:55:00,524 [    INFO] [190/284] sub-656228/sub-656228_ses-1244303662-acq-1244660413-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:55:23,957 [    INFO] [191/284] sub-656228/sub-656228_ses-1246372987-acq-1246487564-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:55:32,052 [    INFO] [192/284] sub-656228/sub-656228_ses-1243569562-acq-1243680862-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:55:32,990 [    INFO] [193/284] sub-656228/sub-656228_ses-1246372987-acq-1246487564-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:55:33,290 [    INFO] [194/284] sub-656228/sub-656228_ses-1243805593-acq-1243928625-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:55:46,440 [    INFO] [195/284] sub-656228/sub-656228_ses-1247233186-acq-1247385134_image+ophys.nwb: 2 issues
+2026-12-17 13:55:48,592 [    INFO] [196/284] sub-656228/sub-656228_ses-1245548523-acq-1245937728_image+ophys.nwb: 2 issues
+2026-12-17 13:55:50,184 [    INFO] [197/284] sub-656228/sub-656228_ses-1245548523-acq-1245937736_image+ophys.nwb: 1 issue
+2026-12-17 13:55:53,427 [    INFO] [198/284] sub-656228/sub-656228_ses-1246372987-acq-1246487567-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:55:57,102 [    INFO] [199/284] sub-656228/sub-656228_ses-1243805593-acq-1243928618-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:07,179 [    INFO] [200/284] sub-656228/sub-656228_ses-1244303662-acq-1244660429-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:21,479 [    INFO] [201/284] sub-656228/sub-656228_ses-1245548523-acq-1245937725_image+ophys.nwb: 2 issues
+2026-12-17 13:56:22,082 [    INFO] [202/284] sub-656228/sub-656228_ses-1243569562-acq-1243680859_image+ophys.nwb: 1 issue
+2026-12-17 13:56:24,679 [    INFO] [203/284] sub-656228/sub-656228_ses-1243805593-acq-1243928625-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:29,310 [    INFO] [204/284] sub-656228/sub-656228_ses-1243569562-acq-1243680859-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:41,404 [    INFO] [205/284] sub-656228/sub-656228_ses-1244303662-acq-1244660429-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:42,723 [    INFO] [206/284] sub-656228/sub-656228_ses-1246372987-acq-1246487566-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:44,392 [    INFO] [207/284] sub-656228/sub-656228_ses-1247233186-acq-1247385128-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:46,323 [    INFO] [208/284] sub-656228/sub-656228_ses-1247233186-acq-1247385133-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:56:55,006 [    INFO] [209/284] sub-656228/sub-656228_ses-1243805593-acq-1243928619_image+ophys.nwb: 1 issue
+2026-12-17 13:56:55,295 [    INFO] [210/284] sub-656228/sub-656228_ses-1243569562-acq-1243680865-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:57:16,300 [    INFO] [211/284] sub-656228/sub-656228_ses-1244303662-acq-1244660413_image+ophys.nwb: 1 issue
+2026-12-17 13:57:18,987 [    INFO] [212/284] sub-656228/sub-656228_ses-1244303662-acq-1244660413-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:57:34,541 [    INFO] [213/284] sub-656228/sub-656228_ses-1246372987-acq-1246487560_image+ophys.nwb: 1 issue
+2026-12-17 13:57:35,575 [    INFO] [214/284] sub-656228/sub-656228_ses-1247233186-acq-1247385136_image+ophys.nwb: 1 issue
+2026-12-17 13:57:36,148 [    INFO] [215/284] sub-656228/sub-656228_ses-1247233186-acq-1247385133_image+ophys.nwb: 1 issue
+2026-12-17 13:57:38,351 [    INFO] [216/284] sub-656228/sub-656228_ses-1246372987-acq-1246487566-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:57:46,956 [    INFO] [217/284] sub-656228/sub-656228_ses-1247233186-acq-1247385136-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:57:48,606 [    INFO] [218/284] sub-656228/sub-656228_ses-1245548523-acq-1245937731-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:58:10,178 [    INFO] [219/284] sub-656228/sub-656228_ses-1244303662-acq-1244660421-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:10,367 [    INFO] [220/284] sub-656228/sub-656228_ses-1243805593-acq-1243928623_image+ophys.nwb: 1 issue
+2026-12-17 13:58:10,610 [    INFO] [221/284] sub-656228/sub-656228_ses-1244303662-acq-1244660417_image+ophys.nwb: 1 issue
+2026-12-17 13:58:15,109 [    INFO] [222/284] sub-656228/sub-656228_ses-1246372987-acq-1246487556-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:20,871 [    INFO] [223/284] sub-656228/sub-656228_ses-1243805593-acq-1243928618-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:21,803 [    INFO] [224/284] sub-656228/sub-656228_ses-1243569562-acq-1243680866-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:25,165 [    INFO] [225/284] sub-656228/sub-656228_ses-1246372987-acq-1246487563-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:26,394 [    INFO] [226/284] sub-656228/sub-656228_ses-1246372987-acq-1246487560-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:41,433 [    INFO] [227/284] sub-656228/sub-656228_ses-1243805593-acq-1243928619-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:56,790 [    INFO] [228/284] sub-656228/sub-656228_ses-1243805593-acq-1243928622_image+ophys.nwb: 1 issue
+2026-12-17 13:58:58,207 [    INFO] [229/284] sub-656228/sub-656228_ses-1243569562-acq-1243680866-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:58,549 [    INFO] [230/284] sub-656228/sub-656228_ses-1243805593-acq-1243928623-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:58:59,178 [    INFO] [231/284] sub-656228/sub-656228_ses-1243569562-acq-1243680859-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:59:04,410 [    INFO] [232/284] sub-656228/sub-656228_ses-1246372987-acq-1246487567_image+ophys.nwb: 1 issue
+2026-12-17 13:59:04,864 [    INFO] [233/284] sub-656228/sub-656228_ses-1247233186-acq-1247385137_image+ophys.nwb: 1 issue
+2026-12-17 13:59:14,613 [    INFO] [234/284] sub-656228/sub-656228_ses-1246372987-acq-1246487567-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:59:28,263 [    INFO] [235/284] sub-656228/sub-656228_ses-1244303662-acq-1244660415-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:59:32,328 [    INFO] [236/284] sub-656228/sub-656228_ses-1245548523-acq-1245937728-raw-movies_image+ophys.nwb: 3 issues
+2026-12-17 13:59:38,646 [    INFO] [237/284] sub-656228/sub-656228_ses-1243805593-acq-1243928616_image+ophys.nwb: 1 issue
+2026-12-17 13:59:39,205 [    INFO] [238/284] sub-656228/sub-656228_ses-1243805593-acq-1243928626_image+ophys.nwb: 1 issue
+2026-12-17 13:59:47,329 [    INFO] [239/284] sub-656228/sub-656228_ses-1243569562-acq-1243680865_image+ophys.nwb: 1 issue
+2026-12-17 13:59:55,167 [    INFO] [240/284] sub-656228/sub-656228_ses-1245548523-acq-1245937731_image+ophys.nwb: 2 issues
+2026-12-17 13:59:55,978 [    INFO] [241/284] sub-656228/sub-656228_ses-1246372987-acq-1246487569-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 13:59:57,389 [    INFO] [242/284] sub-656228/sub-656228_ses-1246372987-acq-1246487564_image+ophys.nwb: 2 issues
+2026-12-17 14:00:02,266 [    INFO] [243/284] sub-656228/sub-656228_ses-1244303662-acq-1244660427-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:06,907 [    INFO] [244/284] sub-656228/sub-656228_ses-1243569562-acq-1243680861_image+ophys.nwb: 1 issue
+2026-12-17 14:00:27,893 [    INFO] [245/284] sub-656228/sub-656228_ses-1246372987-acq-1246487558_image+ophys.nwb: 1 issue
+2026-12-17 14:00:29,085 [    INFO] [246/284] sub-656228/sub-656228_ses-1244303662-acq-1244660427_image+ophys.nwb: 1 issue
+2026-12-17 14:00:40,506 [    INFO] [247/284] sub-656228/sub-656228_ses-1243805593-acq-1243928616-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:46,654 [    INFO] [248/284] sub-656228/sub-656228_ses-1247233186-acq-1247385137-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:46,886 [    INFO] [249/284] sub-656228/sub-656228_ses-1247233186-acq-1247385131-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:49,121 [    INFO] [250/284] sub-656228/sub-656228_ses-1246372987-acq-1246487558-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:52,128 [    INFO] [251/284] sub-656228/sub-656228_ses-1245548523-acq-1245937730-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:00:53,333 [    INFO] [252/284] sub-656228/sub-656228_ses-1246372987-acq-1246487566_image+ophys.nwb: 1 issue
+2026-12-17 14:01:00,323 [    INFO] [253/284] sub-656228/sub-656228_ses-1243569562-acq-1243680866_image+ophys.nwb: 1 issue
+2026-12-17 14:01:18,792 [    INFO] [254/284] sub-656228/sub-656228_ses-1244303662-acq-1244660427-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:19,982 [    INFO] [255/284] sub-656228/sub-656228_ses-1247233186-acq-1247385137-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:20,855 [    INFO] [256/284] sub-656228/sub-656228_ses-1243805593-acq-1243928616-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:26,130 [    INFO] [257/284] sub-656228/sub-656228_ses-1244303662-acq-1244660417-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:26,876 [    INFO] [258/284] sub-656228/sub-656228_ses-1244303662-acq-1244660420-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:28,542 [    INFO] [259/284] sub-656228/sub-656228_ses-1243569562-acq-1243680871-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:32,024 [    INFO] [260/284] sub-656228/sub-656228_ses-1243805593-acq-1243928625_image+ophys.nwb: 1 issue
+2026-12-17 14:01:46,040 [    INFO] [261/284] sub-656228/sub-656228_ses-1245548523-acq-1245937730-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:01:53,314 [    INFO] [262/284] sub-656228/sub-656228_ses-1244303662-acq-1244660425_image+ophys.nwb: 1 issue
+2026-12-17 14:02:01,425 [    INFO] [263/284] sub-656228/sub-656228_ses-1243569562-acq-1243680868-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:08,199 [    INFO] [264/284] sub-656228/sub-656228_ses-1246372987-acq-1246487563-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:12,060 [    INFO] [265/284] sub-656228/sub-656228_ses-1245548523-acq-1245937733_image+ophys.nwb: 1 issue
+2026-12-17 14:02:17,354 [    INFO] [266/284] sub-656228/sub-656228_ses-1243805593-acq-1243928622-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:19,367 [    INFO] [267/284] sub-656228/sub-656228_ses-1244303662-acq-1244660415_image+ophys.nwb: 1 issue
+2026-12-17 14:02:20,491 [    INFO] [268/284] sub-656228/sub-656228_ses-1245548523-acq-1245937728-denoised-movies_image+ophys.nwb: 3 issues
+2026-12-17 14:02:26,524 [    INFO] [269/284] sub-656228/sub-656228_ses-1244303662-acq-1244660425-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:37,868 [    INFO] [270/284] sub-656228/sub-656228_ses-1245548523-acq-1245937727_image+ophys.nwb: 1 issue
+2026-12-17 14:02:42,297 [    INFO] [271/284] sub-656228/sub-656228_ses-1243569562-acq-1243680868-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:46,621 [    INFO] [272/284] sub-656228/sub-656228_ses-1244303662-acq-1244660420-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:02:53,559 [    INFO] [273/284] sub-656228/sub-656228_ses-1244303662-acq-1244660415-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:04,929 [    INFO] [274/284] sub-656228/sub-656228_ses-1247233186-acq-1247385139-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:09,671 [    INFO] [275/284] sub-656228/sub-656228_ses-1243805593-acq-1243928628-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:10,380 [    INFO] [276/284] sub-656228/sub-656228_ses-1246372987-acq-1246487556-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:17,695 [    INFO] [277/284] sub-656228/sub-656228_ses-1243569562-acq-1243680869-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:25,365 [    INFO] [278/284] sub-656228/sub-656228_ses-1243805593-acq-1243928628_image+ophys.nwb: 1 issue
+2026-12-17 14:03:28,319 [    INFO] [279/284] sub-656228/sub-656228_ses-1246372987-acq-1246487563_image+ophys.nwb: 1 issue
+2026-12-17 14:03:31,447 [    INFO] [280/284] sub-656228/sub-656228_ses-1247233186-acq-1247385130-denoised-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:31,459 [    INFO] [281/284] sub-656228/sub-656228_ses-1245548523-acq-1245937727-raw-movies_image+ophys.nwb: 1 issue
+2026-12-17 14:03:43,145 [    INFO] [282/284] sub-656228/sub-656228_ses-1244303662-acq-1244660429_image+ophys.nwb: 1 issue
+2026-12-17 14:04:03,810 [    INFO] [283/284] sub-656228/sub-656228_ses-1245548523-acq-1245937734_image+ophys.nwb: 2 issues
+2026-12-17 14:04:06,188 [    INFO] [284/284] sub-656228/sub-656228_ses-1245548523-acq-1245937730_image+ophys.nwb: 1 issue
+2026-12-17 14:04:07,871 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 769
+By severity:
+  ERROR: 284
+  WARNING: 201
+  INFO: 284
+By validator:
+  dandi: 284
+  pynwb: 284
+  nwbinspector: 201
+By standard:
+  DANDI-LAYOUT: 284
+  NWB: 284
+  N/A: 201
+2026-12-17 14:04:07,873 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.37.35Z-4515.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-17 14:04:08,731 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-14.04.08Z-67984.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000871/000871/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000871/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-17T14:04:12+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 000871 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000871 --output ./derivatives bash './code/run.sh' '.' '000871' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000871/draft/dandiset.yaml?versionId=tcYQjZbea2nGfhCr81G8WlqHCAVWrrkW'
+Log files location: ./logs/duct_
+Wall Clock Time: 1602.771 sec
+Memory Peak Usage (RSS): 3.0 GB
+Memory Average Usage (RSS): 2.8 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 46.9 GB
+Memory Peak Percentage: 17.00%
+Memory Average Percentage: 16.00%
+CPU Peak Usage: 479.90%
+Average CPU Usage: 109.94%
+
