@@ -1,0 +1,283 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+acknowledgement: We thank the Allen Institute founder, Paul G. Allen, for his vision,
+  encouragement, and support.
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Amaya, Avalon; Bawany, Ahad; Caldejon, Shiella; Grasso, Conor; Ha, Vivian;
+  Han, Warren; Henley, Timothy; Johnson, Tye; Kiselycznyk, Carly; Lecoq, Jérôme A.;
+  Nguyen, Katrina; Peene, R. Carter; Pina, Jason E.; Richards, Blake; Seid, Sam; Suarez,
+  Lucas; Swapp, Jackie; Tindall, Josh; Waughman, Xana; Wilkes, Josh; Williford, Ali;
+  Young, Ahrial; Zylberberg, Joel (2026) Allen Institute Openscope - Predictive Learning
+  and Somato-dendritic Coupling (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000871/draft
+contributor:
+- awardNumber: 1 U24 NS 113646-02
+  contactPoint: []
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- email: amayaavalon0@gmail.com
+  identifier: 0000-0003-2274-2892
+  includeInCitation: true
+  name: Amaya, Avalon
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- identifier: 0009-0002-5495-5411
+  includeInCitation: true
+  name: Bawany, Ahad
+  roleName:
+  - dcite:Software
+  schemaKey: Person
+  url: https://github.com/Ahad-Allen
+- email: shiellac@alleninstitute.org
+  includeInCitation: true
+  name: Caldejon, Shiella
+  roleName:
+  - dcite:ProjectAdministration
+  schemaKey: Person
+- email: conorgrasso8@gmail.com
+  identifier: 0009-0003-6384-4075
+  includeInCitation: true
+  name: Grasso, Conor
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: vivian.ha@du.edu
+  identifier: 0009-0005-0093-3825
+  includeInCitation: true
+  name: Ha, Vivian
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: warrenyhan0@gmail.com
+  identifier: 0009-0006-0104-0380
+  includeInCitation: true
+  name: Han, Warren
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- affiliation: []
+  email: thenleyt@yorku.ca
+  identifier: 0000-0001-7327-9055
+  includeInCitation: true
+  name: Henley, Timothy
+  roleName:
+  - dcite:ProjectManager
+  - dcite:Conceptualization
+  schemaKey: Person
+- email: tye.johnson@alleninstitute.org
+  identifier: 0009-0006-7239-7571
+  includeInCitation: true
+  name: Johnson, Tye
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- identifier: 0009-0006-8410-1192
+  includeInCitation: true
+  name: Kiselycznyk, Carly
+  roleName:
+  - dcite:ProjectAdministration
+  schemaKey: Person
+- email: jeromel@alleninstitute.org
+  identifier: 0000-0002-0131-0938
+  includeInCitation: true
+  name: Lecoq, Jérôme A.
+  roleName:
+  - dcite:ProjectLeader
+  schemaKey: Person
+  url: https://github.com/jeromelecoq
+- email: katrina.nguyen@alleninstittute.org
+  identifier: 0009-0009-8547-9703
+  includeInCitation: true
+  name: Nguyen, Katrina
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: carter.peene@alleninstitute.org
+  identifier: 0009-0000-6660-2264
+  includeInCitation: true
+  name: Peene, R. Carter
+  roleName:
+  - dcite:Validation
+  schemaKey: Person
+  url: https://github.com/rcpeene
+- affiliation: []
+  email: Jay.e.pina@gmail.com
+  identifier: 0000-0003-1385-8762
+  includeInCitation: true
+  name: Pina, Jason E.
+  roleName:
+  - dcite:ContactPerson
+  - dcite:ProjectMember
+  - dcite:Conceptualization
+  schemaKey: Person
+- affiliation: []
+  email: blake.richards@mila.quebec
+  identifier: 0000-0001-9662-2151
+  includeInCitation: true
+  name: Richards, Blake
+  roleName: []
+  schemaKey: Person
+- email: sams@alleninstitute.org
+  identifier: 0000-0002-5403-7816
+  includeInCitation: true
+  name: Seid, Sam
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: LucMSuarez@gmail.com
+  identifier: 0009-0002-0121-3334
+  includeInCitation: true
+  name: Suarez, Lucas
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: jackies@alleninstitute.org
+  identifier: 0009-0008-4965-6242
+  includeInCitation: true
+  name: Swapp, Jackie
+  roleName:
+  - dcite:ProjectAdministration
+  schemaKey: Person
+- affiliation: []
+  email: joshua.tindall@mail.mcgill.ca
+  identifier: 0000-0001-7327-9055
+  includeInCitation: true
+  name: Tindall, Josh
+  roleName:
+  - dcite:ProjectMember
+  schemaKey: Person
+- email: futurefabwriter@gmail.com
+  includeInCitation: true
+  name: Waughman, Xana
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: josh.wilkes@alleninstitute.org
+  identifier: 0009-0005-4858-2219
+  includeInCitation: true
+  name: Wilkes, Josh
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: aliw@alleninstitute.org
+  identifier: 0009-0000-7282-7515
+  includeInCitation: true
+  name: Williford, Ali
+  roleName:
+  - dcite:ProjectAdministration
+  schemaKey: Person
+- email: ahrialyoung@gmail.com
+  includeInCitation: true
+  name: Young, Ahrial
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- affiliation: []
+  email: joel.zylberberg@gmail.com
+  identifier: 0000-0002-8208-5698
+  includeInCitation: true
+  name: Zylberberg, Joel
+  roleName:
+  - dcite:ContactPerson
+  - dcite:ProjectLeader
+  schemaKey: Person
+- contactPoint: []
+  identifier: https://ror.org/03cpe7c52
+  includeInCitation: false
+  name: 'Allen Institute '
+  roleName: []
+  schemaKey: Organization
+- contactPoint: []
+  identifier: https://ror.org/01pxwe438
+  includeInCitation: false
+  name: McGill University
+  roleName: []
+  schemaKey: Organization
+- contactPoint: []
+  identifier: https://ror.org/05c22rx21
+  includeInCitation: false
+  name: MILA
+  roleName: []
+  schemaKey: Organization
+- contactPoint: []
+  identifier: https://ror.org/03kqdja62
+  includeInCitation: false
+  name: Vector University
+  roleName: []
+  schemaKey: Organization
+- contactPoint: []
+  identifier: https://ror.org/05fq50484
+  includeInCitation: false
+  name: York University
+  roleName: []
+  schemaKey: Organization
+dateCreated: '2024-01-19T18:43:55.864337+00:00'
+description: This Dataset was a pre-release. For the complete dataset, go to dandiset
+  000336, https://dandiarchive.org/dandiset/000336
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: ' ​Allen Institute Institutional Animal Care and Use Committee (IACUC),
+    protocol 2117 '
+  schemaKey: EthicsApproval
+id: DANDI:000871/draft
+identifier: DANDI:000871
+keywords:
+- 2-Photon Calcium Imaging
+- Multiplane Imaging
+- Distal Apical Dendrites
+- Dendro-somatic Coupling
+- Sensory Prediction
+- Unsupervised Learning
+- Hierarchy
+- Neocortex
+- Pyramidal Neurons
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000871/versions/draft/assets/
+name: Allen Institute Openscope - Predictive Learning and Somato-dendritic Coupling
+relatedResource:
+- identifier: ' 10.1016/j.tins.2012.11.006 '
+  name: 'A cellular mechanism for cortical associations: an organizing principle for
+    the cerebral cortex.'
+  relation: dcite:Describes
+  schemaKey: Resource
+  url: https://pubmed.ncbi.nlm.nih.gov/23273272/
+- identifier: '1810.11393'
+  name: Dendritic cortical microcircuits approximate the backpropagation algorithm
+  relation: dcite:Describes
+  schemaKey: Resource
+  url: https://arxiv.org/abs/1810.11393
+- identifier: 'T. D.10.1016/j.neuron.2018.10.003 '
+  name: 'Predictive Processing: A Canonical Cortical Computation '
+  relation: dcite:Describes
+  schemaKey: Resource
+  url: https://pubmed.ncbi.nlm.nih.gov/30359606/
+- identifier: 10.1038/s41597-023-02214-y
+  name: Responses of pyramidal cell somata and apical dendrites in mouse visual cortex
+    over multiple days
+  relation: dcite:Describes
+  schemaKey: Resource
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10192216/
+- identifier: '10.1038/s41597-023-02214-y '
+  name: Responses of pyramidal cell somata and apical dendrites in mouse visual cortex
+    over multiple days
+  relation: dcite:Describes
+  schemaKey: Resource
+  url: https://pubmed.ncbi.nlm.nih.gov/37198203/
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+url: https://dandiarchive.org/dandiset/000871/draft
+version: draft
+wasGeneratedBy: []
